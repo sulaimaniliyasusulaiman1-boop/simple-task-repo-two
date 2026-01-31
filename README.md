@@ -1,2 +1,3 @@
-# simple-task-repo-two
-Basic demo repo for qualification
+# Simple Task Repo Two
+
+Demo repository created for GitHub connection and task qualification.
